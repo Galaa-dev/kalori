@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Regulamin aplikacji Kalori</title>
+<meta name="description" content="Regulamin aplikacji Kalori: zasady korzystania, wymagania, odpowiedzialność i reklamacje.">
+<style>
+  :root {
+    --bg: #f5f5f7;
+    --surface: #ffffff;
+    --text: #1d1d1f;
+    --text-2: #6e6e73;
+    --separator: rgba(60, 60, 67, .14);
+    --accent: #177d48;
+    --accent-soft: rgba(23, 125, 72, .10);
+    --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg: #0e0e10; --surface: #1b1b1e; --text: #f5f5f7; --text-2: #a1a1a8;
+      --separator: rgba(255, 255, 255, .10); --accent: #3dd68c; --accent-soft: rgba(61, 214, 140, .14);
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0e0e10; --surface: #1b1b1e; --text: #f5f5f7; --text-2: #a1a1a8;
+    --separator: rgba(255, 255, 255, .10); --accent: #3dd68c; --accent-soft: rgba(61, 214, 140, .14);
+  }
+
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 var(--font); -webkit-text-size-adjust: 100%; }
+  .page { max-width: 680px; margin: 0 auto; padding: 40px 20px 64px; display: flex; flex-direction: column; gap: 36px; }
+
+  header { display: flex; flex-direction: column; gap: 6px; }
+  .app { font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+  h1 { font-family: var(--font-display); font-size: 2rem; line-height: 1.15; letter-spacing: -.03em; margin: 0; text-wrap: balance; }
+  .updated { color: var(--text-2); font-size: .9rem; margin: 0; }
+
+  .summary { background: var(--surface); border-radius: 18px; padding: 20px 22px; }
+  .summary h2 { font-size: 1rem; margin: 0 0 10px; }
+  .summary ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; }
+
+  section { display: flex; flex-direction: column; gap: 10px; }
+  h2 { font-family: var(--font-display); font-size: 1.25rem; letter-spacing: -.01em; margin: 0; text-wrap: balance; }
+  h2 .no { color: var(--text-2); font-weight: 500; margin-right: .35em; font-variant-numeric: tabular-nums; }
+  p, ul { margin: 0; }
+  ul { padding-left: 1.2em; display: flex; flex-direction: column; gap: 4px; }
+
+  a { color: var(--accent); text-underline-offset: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+  code { font: .9em ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+  .table-wrap { overflow-x: auto; background: var(--surface); border-radius: 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: .92rem; min-width: 520px; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 14px; border-bottom: 1px solid var(--separator); }
+  tr:last-child td { border-bottom: 0; }
+  th { font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); }
+  td:first-child { font-weight: 600; }
+
+
+  footer { border-top: 1px solid var(--separator); padding-top: 18px; color: var(--text-2); font-size: .9rem; }
+</style>
+<link rel="icon" href="ikona.png">
+<link rel="apple-touch-icon" href="ikona.png">
+</head>
+<body>
+
+<div class="page">
+  <header>
+    <a class="app" href="./" style="text-decoration:none">Kalori</a>
+    <h1>Regulamin</h1>
+    <p class="updated">Obowiązuje od 28 listopada 2026 r.</p>
+  </header>
+
+  <div class="summary">
+    <h2>W skrócie</h2>
+    <ul>
+      <li>Kalori to bezpłatna aplikacja do liczenia kalorii i makroskładników. Działa bez konta.</li>
+      <li>Wartości w aplikacji są orientacyjne. Aplikacja nie zastępuje porady lekarza ani dietetyka.</li>
+      <li>Twoje dane zostają na Twoim urządzeniu. Jak z nimi postępujemy, opisuje <a href="polityka-prywatnosci.html">Polityka prywatności</a>.</li>
+      <li>Aplikacja jest przeznaczona dla osób od 16 lat.</li>
+      <li>Możesz przestać z niej korzystać w każdej chwili, usuwając ją z telefonu.</li>
+    </ul>
+  </div>
+
+  <section>
+    <h2><span class="no">1.</span>Kto udostępnia aplikację</h2>
+    <p>Aplikację Kalori udostępnia Kacper Gołkowski (dalej „my”). Kontakt we wszystkich sprawach, także reklamacje: <a href="mailto:kalorihelp@gmail.com">kalorihelp@gmail.com</a>.</p>
+    <p>Regulamin określa zasady korzystania z aplikacji. Jest regulaminem w rozumieniu ustawy z dnia 18 lipca 2002 r. o świadczeniu usług drogą elektroniczną. Udostępniamy go bezpłatnie w aplikacji (Ustawienia → Regulamin) i na stronie internetowej Kalori, w formie, którą możesz zapisać i wydrukować.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">2.</span>Co oferuje aplikacja</h2>
+    <p>Kalori pozwala prowadzić dziennik posiłków i liczyć kalorie oraz makroskładniki. W szczególności możesz:</p>
+    <ul>
+      <li>wyszukiwać produkty i dania w bazie wbudowanej w aplikację oraz w otwartej bazie Open Food Facts,</li>
+      <li>skanować kody kreskowe i tabele wartości odżywczych, opisywać posiłki słowami lub głosem i robić zdjęcia posiłków, z których aplikacja podpowiada składniki,</li>
+      <li>ustalać cele (także z kalkulatora), zapisywać wagę i wypitą wodę, planować posiłki, korzystać z pomysłów na posiłki i listy zakupów,</li>
+      <li>włączyć przypomnienia, kopię danych w iCloud Drive i synchronizację z aplikacją Apple Health.</li>
+    </ul>
+    <p>Aplikacja jest bezpłatna i nie wymaga zakładania konta. Funkcje możemy rozwijać, zmieniać albo wycofywać w kolejnych wersjach.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">3.</span>Wymagania techniczne</h2>
+    <ul>
+      <li>iPhone z systemem iOS 15 lub nowszym.</li>
+      <li>Dostęp do internetu – do wyszukiwania w Open Food Facts i odczytu kodów produktów spoza bazy wbudowanej. Pozostałe funkcje działają bez internetu.</li>
+      <li>Niektóre funkcje wymagają Twojej zgody w systemie (aparat, mikrofon i rozpoznawanie mowy, powiadomienia, Apple Health, iCloud Drive) albo nowszego iPhone'a i systemu (np. rozpoznawanie posiłku przez model językowy Apple działający na urządzeniu).</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="no">4.</span>Umowa: zawarcie i zakończenie</h2>
+    <p>Umowa o korzystanie z aplikacji zostaje zawarta, gdy przy pierwszym uruchomieniu zaakceptujesz Regulamin. Jest zawarta na czas nieokreślony i jest bezpłatna.</p>
+    <p>Możesz ją zakończyć w każdej chwili, bez podawania przyczyny, usuwając aplikację z telefonu. Jeśli chcesz najpierw usunąć swoje dane, w tym kopie w iCloud Drive i dane zapisane w Apple Health, użyj opcji Ustawienia → Twoje dane → Usuń wszystkie dane.</p>
+    <p>Możemy zakończyć udostępnianie aplikacji albo jej funkcji z ważnych przyczyn (np. zmiana przepisów, koniec działania usługi zewnętrznej, względy bezpieczeństwa). Poinformujemy o tym z wyprzedzeniem w aplikacji lub na stronie internetowej Kalori.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">5.</span>Wiek</h2>
+    <p>Aplikacja jest przeznaczona dla osób, które ukończyły 16 lat. Informacje o napojach alkoholowych służą wyłącznie liczeniu kalorii przez osoby pełnoletnie i nie zachęcają do picia alkoholu.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">6.</span>Wartości orientacyjne i zdrowie</h2>
+    <p>Wartości odżywcze pochodzą z tabel sieci i producentów, z etykiet oraz z bazy Open Food Facts, którą tworzą jej użytkownicy. Część pozycji ma wartości szacunkowe (oznaczone w aplikacji m.in. „średnie”, „szacunek” albo „~”). Rzeczywiste wartości mogą się różnić, np. przez zmianę receptury, porcji lub oferty. W karcie produktu pokazujemy źródło danych.</p>
+    <p>Kalori nie jest wyrobem medycznym i nie zastępuje porady lekarza ani dietetyka. Cel z kalkulatora wynika z ogólnego wzoru i ma charakter orientacyjny. Wymienniki węglowodanowe (WW, WBT) są przybliżone – dawki insuliny ustalaj z lekarzem. Przed decyzjami dotyczącymi zdrowia, dużą zmianą masy ciała, a także w ciąży, przy chorobach przewlekłych lub zaburzeniach odżywiania skonsultuj się z lekarzem lub dietetykiem.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">7.</span>Zasady korzystania</h2>
+    <ul>
+      <li>Korzystaj z aplikacji zgodnie z prawem, Regulaminem i jej przeznaczeniem.</li>
+      <li>Nie dostarczaj treści o charakterze bezprawnym (np. w nazwach własnych produktów czy opisach).</li>
+      <li>Nie ingeruj w działanie aplikacji, nie obchodź jej zabezpieczeń i nie używaj jej do pobierania danych w sposób zautomatyzowany – w granicach, na jakie pozwala prawo.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="no">8.</span>Usługi zewnętrzne</h2>
+    <p>Część funkcji korzysta z usług innych podmiotów, na ich zasadach: bazy Open Food Facts (dane na licencji ODbL, zdjęcia na licencji CC BY-SA), aplikacji Apple Health, iCloud Drive, rozpoznawania mowy i obrazu w iOS. Nie odpowiadamy za dostępność tych usług ani za treść danych, które w nich udostępniają inni. Aplikacja zawiera biblioteki open source – ich licencje są w Ustawieniach → Licencje.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">9.</span>Prawa do aplikacji i znaki towarowe</h2>
+    <p>Aplikacja, jej wygląd i teksty są chronione prawem autorskim. Na czas trwania umowy możesz z niej korzystać do własnego, niekomercyjnego użytku, także na zasadach licencji użytkownika końcowego App Store (Apple Licensed Application End User License Agreement).</p>
+    <p>Nazwy sieci, sklepów i produktów należą do ich właścicieli i służą tylko wskazaniu, skąd pochodzą dane. Kalori nie jest powiązana z tymi podmiotami ani przez nie wspierana.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">10.</span>Twoje dane</h2>
+    <p>Dane, które wpisujesz, zostają na Twoim urządzeniu, a do iCloud Drive i Apple Health trafiają tylko za Twoją zgodą. Nie mamy do nich dostępu, więc nie możemy ich odtworzyć – o kopię dbasz sam (Ustawienia → Kopia zapasowa). Szczegóły opisuje <a href="polityka-prywatnosci.html">Polityka prywatności</a>.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">11.</span>Odpowiedzialność</h2>
+    <p>Dokładamy starań, żeby aplikacja działała poprawnie, a dane były aktualne, ale nie gwarantujemy, że będzie działać bez przerw i błędów. W granicach dopuszczalnych przez prawo nie odpowiadamy za skutki decyzji podjętych wyłącznie na podstawie wartości orientacyjnych ani za utratę danych, której przyczyna leży poza nami (np. usunięcie aplikacji bez kopii, awaria telefonu).</p>
+    <p>Powyższe nie wyłącza ani nie ogranicza uprawnień, które przysługują konsumentowi na podstawie bezwzględnie obowiązujących przepisów, w tym ustawy o prawach konsumenta.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">12.</span>Reklamacje</h2>
+    <p>Reklamację, np. gdy aplikacja nie działa zgodnie z Regulaminem, wyślij na <a href="mailto:kalorihelp@gmail.com">kalorihelp@gmail.com</a>. Opisz problem, podaj model iPhone'a, wersję iOS i wersję aplikacji (Ustawienia → Wersja). Odpowiemy w ciągu 14 dni.</p>
+    <p>Jako konsument możesz też skorzystać z pozasądowych sposobów rozpatrywania sporów, np. pomocy miejskiego lub powiatowego rzecznika konsumentów albo wojewódzkiego inspektoratu Inspekcji Handlowej (więcej na <a href="https://uokik.gov.pl" target="_blank" rel="noopener">uokik.gov.pl</a>).</p>
+  </section>
+
+  <section>
+    <h2><span class="no">13.</span>Zmiany Regulaminu</h2>
+    <p>Regulamin możemy zmienić z ważnych przyczyn: zmiany przepisów, wprowadzenia lub wycofania funkcji, względów bezpieczeństwa albo zmian w usługach zewnętrznych. O zmianie poinformujemy w aplikacji i poprosimy o akceptację nowej wersji. Jeśli jej nie zaakceptujesz, możesz zakończyć umowę, usuwając aplikację.</p>
+  </section>
+
+  <section>
+    <h2><span class="no">14.</span>Postanowienia końcowe</h2>
+    <p>Regulamin podlega prawu polskiemu. Jeśli jesteś konsumentem, nie pozbawia Cię to ochrony, jaką dają Ci bezwzględnie obowiązujące przepisy państwa, w którym masz miejsce zwykłego pobytu. W sprawach nieuregulowanych stosuje się przepisy prawa polskiego, w szczególności Kodeksu cywilnego, ustawy o świadczeniu usług drogą elektroniczną i ustawy o prawach konsumenta.</p>
+  </section>
+
+  <footer>Kalori · Regulamin · stan na 28.11.2026</footer>
+</div>
+</body>
+</html>
